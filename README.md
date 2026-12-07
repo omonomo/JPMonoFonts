@@ -21,7 +21,7 @@
 
 ### Gyaragga (ギャラガ)
 
-- 素材フォント: [Reggae One (レゲエ One)](https://github.com/fontworks-fonts/Reggae/)
+- 素材フォント: [Reggae One (レゲエ One)](https://github.com/fontworks-fonts/Reggae)
 - 半角:全角比率 3:5
 - OpenTypeの "liga" フィーチャを削除しています。
 - 手動で調整、改変したグリフ: 0 I l * , . ; : { } | (半角)、０ Ｉ ｌ ， ． ； ： ｛ ｝ (全角)
